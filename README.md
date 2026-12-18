@@ -1,1 +1,1 @@
-> *Coding and hacking. Quietly.*
+> *coding and hacking. Quietly.*
