@@ -1,4 +1,4 @@
-<h1 align="left">👨‍💻 Ajnur Ademi</h1>
+<h1 align="left">Ajnur Ademi</h1>
 
 ###
 
